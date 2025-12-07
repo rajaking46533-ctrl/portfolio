@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us - AppCo</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        /* Logo */
+        .logo {
+            position: absolute;
+            top: 40px;
+            left: 80px;
+        }
+
+        /* Header / Title */
+        header {
+            position: absolute;
+            top: 55px;
+            left: 300px;
+            font-size: 35px;
+            font-weight: bold;
+        }
+
+        /* Navigation bar */
+        nav {
+            position: absolute;
+            top: 60px;
+            right: 150px;
+        }
+
+        .button {
+            margin-left: 15px;
+            padding: 10px 20px;
+            background-color: #1E88E5;
+            border: none;
+            color: Black;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        /* Main About Section */
+        .about-section {
+            width: 80%;
+            margin: 200px auto 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .about-img {
+            width: 420px;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .about-text {
+            width: 50%;
+            font-size: 20px;
+            line-height: 32px;
+        }
+
+        h2 {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Logo -->
+    <img src="logo2.png" class="logo" width="200" height="150">
+
+    <!-- Website name -->
+    <header>AppCo</header>
+
+    <!-- Navigation -->
+    <nav>
+        <button class="button" onclick="window.location.href='home.html'">Home</button>
+        <button class="button" onclick="window.location.href='about.html'">About</button>
+        <button class="button" onclick="window.location.href='service.html'">Services</button>
+        <button class="button" onclick="window.location.href='contact.html'">Contact</button>
+        <button class="button" style="background:#0a69c7;" onclick="window.location.href='new.html'">Get Started</button>
+    </nav>
+
+    <!-- About Content -->
+    <div class="about-section">
+
+        <!-- Image -->
+        <img src="about.jpg" class="about-img" alt="About AppCo">
+
+        <!-- Text -->
+        <div class="about-text">
+            <h2>About Us</h2>
+            <p>
+                Welcome to <b>AppCo</b>. We are a dynamic team providing
+                <b>Web Development, App Development</b> and 
+                <b>Digital Marketing</b> solutions for businesses around the globe.
+            </p>
+            <p>
+                Our mission is to deliver high-quality digital products that
+                help companies grow, reach more customers, and build a strong online presence.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
